@@ -8,7 +8,7 @@ I design systems, write them, run them in production and fix them when they brea
 
 ## Systems I've built and run
 
-<picture><source media="(max-width: 1099px)" srcset="./assets/map-phone.svg"><img alt="Map of seven systems by layer. Channels: WhatsApp, Telegram, Messenger, Instagram, email and web. Agents: 1 agents in production, 2 agent orchestration. Platform: 3 multi-tenant SaaS. Models: 4 LLM inference, 5 judge distillation, 6 speech and video. Across every layer: 7 security." src="./assets/map-wide.svg"></picture>
+<picture><source media="(max-width: 1199px)" srcset="./assets/map-phone.svg"><img alt="Map of seven systems by layer. Channels: WhatsApp, Telegram, Messenger, Instagram, email and web. Agents: 1 agents in production, 2 agent orchestration. Platform: 3 multi-tenant SaaS. Models: 4 LLM inference, 5 judge distillation, 6 speech and video. Across every layer: 7 security." src="./assets/map-wide.svg"></picture>
 
 ### Agents
 
@@ -20,7 +20,7 @@ I design systems, write them, run them in production and fix them when they brea
 
 **3 · Multi-tenant SaaS.** FastAPI services on Kubernetes with PostgreSQL row-level security, usage metering, RAG, and one inbox across WhatsApp, Telegram, Messenger, Instagram, email and web.
 
-<picture><source media="(max-width: 1099px) and (prefers-reduced-motion: reduce)" srcset="./assets/saas-phone-still.svg"><source media="(max-width: 1099px)" srcset="./assets/saas-phone.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/saas-wide-still.svg"><img alt="Drawing of the SaaS platform. Six channels arrive in one inbox, are handled by FastAPI services on Kubernetes with RAG and usage metering, and are stored in PostgreSQL, where row-level security separates the tenants." src="./assets/saas-wide.svg"></picture>
+<picture><source media="(max-width: 1199px) and (prefers-reduced-motion: reduce)" srcset="./assets/saas-phone-still.svg"><source media="(max-width: 1199px)" srcset="./assets/saas-phone.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/saas-wide-still.svg"><img alt="Drawing of the SaaS platform. Six channels arrive in one inbox, are handled by FastAPI services on Kubernetes with RAG and usage metering, and are stored in PostgreSQL, where row-level security separates the tenants." src="./assets/saas-wide.svg"></picture>
 
 <details>
 <summary><b>Tools: Backend</b></summary>
@@ -66,7 +66,7 @@ WordPress · WooCommerce · LearnDash · Moodle · Medusa · Electron · SharePo
 
 **4 · LLM inference.** Moved production workloads from hosted APIs to self-hosted vLLM: FP8 weights, KV-cache quantisation and offload, prefix caching, and a fair-queue gateway across tenants. Capacity set by measured concurrency, not guesswork.
 
-<picture><source media="(max-width: 1099px) and (prefers-reduced-motion: reduce)" srcset="./assets/inference-phone-still.svg"><source media="(max-width: 1099px)" srcset="./assets/inference-phone.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/inference-wide-still.svg"><img alt="Drawing of the inference setup. Tenants send requests to a fair-queue gateway, which feeds self-hosted vLLM running FP8 weights, prefix caching, and a quantised and offloaded KV cache." src="./assets/inference-wide.svg"></picture>
+<picture><source media="(max-width: 1199px) and (prefers-reduced-motion: reduce)" srcset="./assets/inference-phone-still.svg"><source media="(max-width: 1199px)" srcset="./assets/inference-phone.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/inference-wide-still.svg"><img alt="Drawing of the inference setup. Tenants send requests to a fair-queue gateway, which feeds self-hosted vLLM running FP8 weights, prefix caching, and a quantised and offloaded KV cache." src="./assets/inference-wide.svg"></picture>
 
 **5 · Judge distillation.** Turned an LLM judge, checked against human ratings, into a small Bradley–Terry reward model. LoRA training on my own RTX 5090.
 
