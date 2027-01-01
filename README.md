@@ -1,5 +1,7 @@
 # Bisharah Estephan
 
+I'm Bisharah Estephan, a solutions architect, software engineer and technology partner working worldwide in English and Arabic. I design, build and run AI systems, SaaS platforms, mobile apps and cloud infrastructure, and I run my own studio, [Estephan](https://estephansoftware.com).
+
 **Solutions architect. I design systems, write them, run them in production and fix them when they break.**
 
 ### Systems I've built and run
@@ -27,6 +29,7 @@
 - **Automation, media and testing:** Scrapy · Selenium · Playwright · Vitest · pytest · Remotion · ffmpeg
 
 ### Open code
-- **pathcreators:** runs a FaithTech build night end to end: Kubernetes, AI gateway, Python, Go and TypeScript. Public source, noncommercial licence.
+- **[pathcreators](https://github.com/estephanbe/pathcreators):** runs a FaithTech build night end to end: Kubernetes, AI gateway, Python, Go and TypeScript. Public source, noncommercial licence.
+- **[train-a-model-in-1-hour](https://github.com/estephanbe/train-a-model-in-1-hour):** a readability classifier for English text, trained and validated within an hour, with its evaluation and limits written up. Python, scikit-learn and DeBERTa.
 
 **Technology partner, consultant & solutions architect**
